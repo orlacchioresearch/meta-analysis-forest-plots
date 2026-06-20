@@ -1,0 +1,11 @@
+study,year,events_treatment,n_treatment,events_control,n_control
+Trial 1,2014,30,92,44,128
+Trial 2,2015,84,265,96,202
+Trial 8,2015,71,267,72,265
+Trial 10,2017,30,99,111,279
+Trial 6,2021,83,297,65,148
+Trial 4,2022,66,229,137,292
+Trial 5,2023,46,186,62,179
+Trial 9,2024,59,266,42,213
+Trial 3,2025,62,244,64,210
+Trial 7,2025,33,194,93,287
